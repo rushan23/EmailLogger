@@ -1,0 +1,10 @@
+# Ignore Google API credentials & tokens
+credentials.json
+token.json
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore environment files (if you use them later)
+.env
